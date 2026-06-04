@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# downloaded weights & data (large, regenerable)
+gpt2/
+*.pth
+*.pt
+data/
+the-verdict.txt
